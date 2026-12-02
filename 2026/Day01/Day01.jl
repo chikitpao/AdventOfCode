@@ -1,4 +1,4 @@
-""" AoC 2020 Day 01: Dusty Shed
+""" AoC 2026 Day 01: Dusty Shed
     Author: Chi-Kit Pao
 
     Commands:
