@@ -29,7 +29,7 @@ function part2(mapping::Dict, waypoints::String)::Int64
     for char ∈ collect(waypoints)
         waypoint_dict[char] += 1
     end
-    # My input only has five color!
+    # My input only has five colors!
     colors = []
     for x ∈ waypoint_dict
         # Collect colors except the red color, since it needs special handling (1 -> 7).
