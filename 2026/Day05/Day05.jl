@@ -1,4 +1,4 @@
-""" AoC 2026 Day 05: 
+""" AoC 2026 Day 05: Rhythmic Factory
     Author: Chi-Kit Pao
 
     Commands:
